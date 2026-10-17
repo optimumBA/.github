@@ -1,15 +1,23 @@
 # Good software starts with deciding what matters.
 
-We help teams decide what to build and carry it through to working software. Our work covers Elixir and Phoenix applications, AI features, and the development workflows that support them.
+We help teams decide what to build and carry it through to working software. We build Elixir and Phoenix applications, improve development workflows, and help teams use coding agents effectively.
 
-Bring us an application that needs work, a feature you want to build, or a development process that keeps getting in the way. We can help define the scope, work on the implementation, and put useful checks around the result.
+Work with [Almir Sarajčić](https://almirsarajcic.com/) through Optimum Tech. He uses coding agents to deliver software and takes responsibility for technical decisions, verification and the final result.
+
+## How we can help
+
+- **Elixir and Phoenix development:** features, fixes and integrations, with relevant checks and a usable handoff.
+- **Development workflows and faster feedback:** shorten feedback loops while keeping useful checks. Improve builds, tests, CI/CD, preview environments and review practices, with or without coding agents.
+- **Coding-agent workflows:** useful context, clear tasks, review and verification, with guidance your team can reuse.
+
+We agree on a concrete outcome, what is included, the checks that show it works and the handoff you need.
 
 **[Tell us what you're building](mailto:consulting@optimum.ba)**
 
 ## Products
 
-- [Kogen](https://kogen.dev/) ([source](https://github.com/KogenAI/kogen)) - A software-building system designed around feature shaping, implementation, checks and independent review.
-- [Combobulate](https://combobulate.dev/) - Build and publish static websites and Vite apps through Telegram.
+- [Kogen](https://kogen.dev/) - A software-building system in development, designed around feature shaping, implementation, checks and independent review.
+- [Combobulate](https://combobulate.dev/) - Earlier product work on building and publishing static websites and Vite apps through Telegram. The former hosted service is retired.
 - [ElixirDrops](https://elixirdrops.net/) ([source](https://github.com/optimumBA/elixir_drops)) - A platform for publishing and discovering practical Elixir and Phoenix tips.
 - [Skeptic.bot](https://skeptic.bot/) ([source](https://github.com/optimumBA/skeptic_bot)) - Search conspiracy and alternative podcasts, ask questions, and find the episodes behind the answers.
 
