@@ -24,7 +24,6 @@ We agree on a concrete outcome, what is included, the checks that show it works 
 ## Tools and resources
 
 - [elixir.menu](https://elixir.menu/) - A guide to choosing tools for Elixir applications.
-- [phx.tools](https://phx.tools/) - Set up an Elixir and Phoenix development environment on Linux or macOS.
 - [Why Elixir?](https://whyelixir.dev/) - An introduction to Elixir and why we use it.
 - [OptimumCredo](https://github.com/optimumBA/optimum_credo) - Custom Credo checks for Elixir projects.
 - [GitHub Workflows Generator](https://github.com/optimumBA/github_workflows_generator) - Define GitHub Actions workflows in Elixir and generate the YAML.
@@ -34,6 +33,7 @@ We agree on a concrete outcome, what is included, the checks that show it works 
 
 Earlier projects, preserved as public code archives. They are no longer maintained.
 
+- [phx.tools](https://github.com/optimumBA/phx.tools) - Former Elixir and Phoenix environment setup script for Linux and macOS. Website and hosted installer retired.
 - [OptimumGenInfra](https://github.com/optimumBA/optimum_gen_infra) - Generated infrastructure and CI/CD configuration for Elixir and Phoenix applications. No longer sold.
 - [SaseMango](https://github.com/optimumBA/sase_mango) - Company research for the Sarajevo Stock Exchange.
 - [Prati.ba](https://github.com/optimumBA/prati_ba) - News discovery across Bosnian publications.
