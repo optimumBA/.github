@@ -2,7 +2,7 @@
 
 We help teams decide what to build and carry it through to working software. We build Elixir and Phoenix applications, improve development workflows, and help teams use coding agents effectively.
 
-Work with [Almir Sarajčić](https://almirsarajcic.com/) through Optimum Tech. He uses coding agents to deliver software and takes responsibility for technical decisions, verification and the final result.
+Work with [Almir Sarajčić](https://almirsarajcic.com/) through Optimum Tech, LLC. He uses coding agents to deliver software and takes responsibility for technical decisions, verification and the final result.
 
 ## How we can help
 
@@ -16,7 +16,7 @@ We agree on a concrete outcome, what is included, the checks that show it works 
 
 ## Products
 
-- [Kogen](https://kogen.dev/) - A software-building system in development, designed around feature shaping, implementation, checks and independent review.
+- [Kogen](https://kogen.dev/) - You decide how a feature should work. Kogen implements it, runs the checks, gets an independent review and commits the result.
 - [Combobulate](https://combobulate.dev/) - Earlier product work on building and publishing static websites and Vite apps through Telegram. The former hosted service is retired.
 - [ElixirDrops](https://elixirdrops.net/) ([source](https://github.com/optimumBA/elixir_drops)) - A platform for publishing and discovering practical Elixir and Phoenix tips.
 - [Skeptic.bot](https://skeptic.bot/) ([source](https://github.com/optimumBA/skeptic_bot)) - Search conspiracy and alternative podcasts, ask questions, and find the episodes behind the answers.
