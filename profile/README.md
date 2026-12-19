@@ -12,14 +12,12 @@ Work with [Almir Sarajčić](https://almirsarajcic.com/) through Optimum Tech, L
 
 We agree on a concrete outcome, what is included, the checks that show it works and the handoff you need.
 
-**[Tell us what you're building](mailto:consulting@optimum.ba)**
+**[Tell us what you're building](mailto:almir@optimum.ba)**
 
 ## Products
 
 - [Kogen](https://kogen.dev/) - You decide how a feature should work. Kogen implements it, runs the checks, gets an independent review and commits the result.
-- [Combobulate](https://combobulate.dev/) - Earlier product work on building and publishing static websites and Vite apps through Telegram. The former hosted service is retired.
 - [ElixirDrops](https://elixirdrops.net/) ([source](https://github.com/optimumBA/elixir_drops)) - A platform for publishing and discovering practical Elixir and Phoenix tips.
-- [Skeptic.bot](https://skeptic.bot/) ([source](https://github.com/optimumBA/skeptic_bot)) - Search conspiracy and alternative podcasts, ask questions, and find the episodes behind the answers.
 
 ## Tools and resources
 
@@ -33,6 +31,8 @@ We agree on a concrete outcome, what is included, the checks that show it works 
 
 Earlier projects, preserved as public code archives. They are no longer maintained.
 
+- [Combobulate](https://combobulate.dev/) - Earlier product work on building and publishing static websites and Vite apps through Telegram. The former hosted service is retired.
+- [Skeptic.bot](https://skeptic.bot/) ([source](https://github.com/optimumBA/skeptic_bot)) - Search conspiracy and alternative podcasts, ask questions, and find the episodes behind the answers.
 - [phx.tools](https://github.com/optimumBA/phx.tools) - Former Elixir and Phoenix environment setup script for Linux and macOS. Website and hosted installer retired.
 - [OptimumGenInfra](https://github.com/optimumBA/optimum_gen_infra) - Generated infrastructure and CI/CD configuration for Elixir and Phoenix applications. No longer sold.
 - [SaseMango](https://github.com/optimumBA/sase_mango) - Company research for the Sarajevo Stock Exchange.
@@ -59,4 +59,4 @@ Earlier projects, preserved as public code archives. They are no longer maintain
 
 From 2022 to January 2026, we operated as Optimum BH, an Elixir and Phoenix agency. Optimum Tech continues with products and consulting.
 
-[optimum.ba](https://optimum.ba/) · [LinkedIn](https://www.linkedin.com/company/optimum-tech-llc/) · [consulting@optimum.ba](mailto:consulting@optimum.ba)
+[optimum.ba](https://optimum.ba/) · [LinkedIn](https://www.linkedin.com/company/optimum-tech-llc/) · [almir@optimum.ba](mailto:almir@optimum.ba)
