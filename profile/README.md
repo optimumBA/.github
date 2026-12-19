@@ -2,7 +2,7 @@
 
 We help teams decide what to build and carry it through to working software. We build Elixir and Phoenix applications, improve development workflows, and help teams use coding agents effectively.
 
-Work with [Almir Sarajčić](https://almirsarajcic.com/) through Optimum Tech, LLC. He uses coding agents to deliver software and takes responsibility for technical decisions, verification and the final result.
+Work directly with me ([Almir Sarajčić](https://almirsarajcic.com/)) through Optimum Tech, LLC. I use coding agents to deliver software and take responsibility for technical decisions, verification and the final result.
 
 ## How we can help
 
